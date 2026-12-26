@@ -12,7 +12,26 @@
  * closed or lost its tax status, and never name or give contact details of the
  * person who registered the domain.
  */
+export type MainSite = {
+  /** The group's public name. */
+  name: string
+  /** One sentence on what the group does. */
+  about: string
+  /** https address of its main page. */
+  url: string
+  /** https address where its site lists its projects. */
+  projectsUrl: string
+  projects: readonly { name: string; about: string }[]
+}
+
 export type HoldingPage = {
+  /**
+   * Set only when the group has its own main website elsewhere. The page then
+   * sends visitors there, with a short list of what the group runs, in place of
+   * the on-hold wording and the facts below. List only what that site itself
+   * shows, in plain words.
+   */
+  mainSite?: MainSite
   /** The bare domain, e.g. `example.org`. */
   domain: string
   /** The group's public name and town. '' while it is not confirmed. */
@@ -41,6 +60,28 @@ export type HoldingPage = {
 }
 
 export const holdingPage: HoldingPage | null = {
+  mainSite: {
+    name: 'The WonderSeed Foundation',
+    about:
+      'The foundation helps young people build emotional intelligence, using storytelling, virtual reality and AI.',
+    url: 'https://wonderseedfoundation.org/',
+    projectsUrl: 'https://wonderseedfoundation.org/#programs',
+    projects: [
+      {
+        name: 'Express Yourself Program',
+        about:
+          'Six weeks with young people in custody, helping them put their own story into words.',
+      },
+      {
+        name: 'The Belief Program',
+        about: 'Helps at-risk young people in the city build confidence and get ready for work.',
+      },
+      {
+        name: 'Mindful Communication',
+        about: 'Teaches young people to listen, say what they mean and connect with others.',
+      },
+    ],
+  },
   domain: 'wonderseedstudios.org',
   originalUser: 'The WonderSeed Foundation, in Encino, California',
   appliedOn: 'August 2022',

@@ -202,33 +202,37 @@ export type SiteConfig = {
 
 export const siteConfig: SiteConfig = {
   name: 'The WonderSeed Foundation',
-  tagline: 'Encino, California',
-  mission: 'Awaiting information from the charity.',
-  donationUrl: '',
-  volunteerUrl: '',
+  tagline: 'Los Angeles, California',
+  mission:
+    'Helping young people build emotional intelligence through storytelling, virtual reality and AI.',
+  // Its main page, where its own Donate button is.
+  donationUrl: 'https://wonderseedfoundation.org/',
+  // Its contact form, which has a Volunteering choice.
+  volunteerUrl: 'https://wonderseedfoundation.org/contact',
   description:
-    'This web address, wonderseedstudios.org, was registered for The WonderSeed Foundation in Encino, California.',
+    'The WonderSeed Foundation helps young people build emotional intelligence. Its main website is wonderseedfoundation.org.',
   shortDescription:
-    'This web address, wonderseedstudios.org, was registered for The WonderSeed Foundation in Encino, California.',
+    'The WonderSeed Foundation helps young people build emotional intelligence. Its main website is wonderseedfoundation.org.',
   // The project address until this repository serves the domain itself (public/CNAME).
   url: 'https://freeforcharity.github.io',
   twitterHandle: '',
-  contactEmail: '',
+  contactEmail: 'info@wonderseedfoundation.org',
   keywords: ['nonprofit', 'charity', 'The WonderSeed Foundation'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [],
   ein: '',
-  phone: { display: '', tel: '' },
+  phone: { display: '(818) 231-0235', tel: '8182310235' },
   addresses: [
     {
-      label: 'Location',
-      lines: ['Encino, California'],
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Encino%2C%20California',
+      label: 'California Office',
+      lines: ['1282 W 2nd Street', 'Los Angeles, CA 90026'],
+      mapUrl:
+        'https://www.google.com/maps/search/?api=1&query=1282+W+2nd+Street+Los+Angeles+CA+90026',
     },
   ],
   governingState: '',
-  taxStatusLabel: '',
+  taxStatusLabel: 'a US 501c3 Non Profit',
   guidestar: {
     sealUrl: '',
     profileUrl: '',
@@ -240,7 +244,7 @@ export const siteConfig: SiteConfig = {
     hubUrl: 'https://freeforcharity.org/hub/',
   },
   // Still awaiting the charity; each shows a placeholder until it is filled in.
-  pending: ['email', 'phone', 'ein', 'social', 'team', 'donationUrl', 'volunteerUrl'],
+  pending: ['ein', 'social', 'team'],
 }
 
 function configuredBasePath(): string {
