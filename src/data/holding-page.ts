@@ -40,4 +40,12 @@ export type HoldingPage = {
   openToOthers: boolean
 }
 
-export const holdingPage: HoldingPage | null = null
+export const holdingPage: HoldingPage | null = {
+  domain: 'wonderseedstudios.org',
+  originalUser: 'The WonderSeed Foundation, in Encino, California',
+  appliedOn: 'August 2022',
+  originalUse: '',
+  lastSeenWorking: '',
+  archiveUrl: '',
+  openToOthers: false,
+}
