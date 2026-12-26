@@ -203,13 +203,16 @@ export type SiteConfig = {
 export const siteConfig: SiteConfig = {
   name: 'The WonderSeed Foundation',
   tagline: 'Encino, California',
-  mission: 'Awaiting information from the charity.',
-  donationUrl: '',
-  volunteerUrl: '',
+  mission:
+    'Helping young people build emotional intelligence through storytelling, virtual reality and AI.',
+  // Its main page, where its own Donate button is.
+  donationUrl: 'https://wonderseedfoundation.org/',
+  // Its contact form, which has a Volunteering choice.
+  volunteerUrl: 'https://wonderseedfoundation.org/contact',
   description:
-    'This web address, wonderseedstudios.org, was registered for The WonderSeed Foundation in Encino, California.',
+    'The WonderSeed Foundation helps young people build emotional intelligence. Its main website is wonderseedfoundation.org.',
   shortDescription:
-    'This web address, wonderseedstudios.org, was registered for The WonderSeed Foundation in Encino, California.',
+    'The WonderSeed Foundation helps young people build emotional intelligence. Its main website is wonderseedfoundation.org.',
   // The project address until this repository serves the domain itself (public/CNAME).
   url: 'https://freeforcharity.github.io',
   twitterHandle: '',
@@ -240,7 +243,7 @@ export const siteConfig: SiteConfig = {
     hubUrl: 'https://freeforcharity.org/hub/',
   },
   // Still awaiting the charity; each shows a placeholder until it is filled in.
-  pending: ['email', 'phone', 'ein', 'social', 'team', 'donationUrl', 'volunteerUrl'],
+  pending: ['email', 'phone', 'ein', 'social', 'team'],
 }
 
 function configuredBasePath(): string {
