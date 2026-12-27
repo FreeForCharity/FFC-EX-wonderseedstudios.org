@@ -21,6 +21,7 @@ jest.mock('../../src/components/ui/TeamMemberCard', () => {
 })
 
 import HomePage from '../../src/app/home-page'
+import { holdingPage } from '../../src/data/holding-page'
 import { PENDING_TEXT, isPending } from '../../src/lib/site.config'
 
 describe('HomePage (app/home-page)', () => {
@@ -30,8 +31,14 @@ describe('HomePage (app/home-page)', () => {
 
   it('should render TheFreeForCharityTeam component', () => {
     render(<HomePage />)
-    // A roster the charity has not supplied yet renders a placeholder instead.
-    if (isPending('team')) expect(screen.getByText(PENDING_TEXT)).toBeInTheDocument()
+    // A roster the charity has not supplied yet renders a placeholder instead, or
+    // a link to the team page of the group's main website when it has one.
+    if (isPending('team') && holdingPage?.mainSite)
+      expect(screen.getByRole('link', { name: 'Meet the team' })).toHaveAttribute(
+        'href',
+        holdingPage.mainSite.teamUrl
+      )
+    else if (isPending('team')) expect(screen.getByText(PENDING_TEXT)).toBeInTheDocument()
     else expect(screen.getAllByTestId('team-member-card').length).toBeGreaterThan(0)
   })
 })
