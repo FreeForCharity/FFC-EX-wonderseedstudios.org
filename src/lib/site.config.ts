@@ -215,8 +215,8 @@ export const siteConfig: SiteConfig = {
     'WonderSeed Studios is a project of The WonderSeed Foundation, and it is under development. The foundation helps young people build emotional intelligence.',
   shortDescription:
     'WonderSeed Studios is a project of The WonderSeed Foundation, and it is under development. The foundation helps young people build emotional intelligence.',
-  // The project address until this repository serves the domain itself (public/CNAME).
-  url: 'https://freeforcharity.github.io',
+  // Served at its own domain, named in public/CNAME.
+  url: 'https://wonderseedstudios.org',
   twitterHandle: '',
   contactEmail: 'info@wonderseedfoundation.org',
   keywords: ['nonprofit', 'charity', 'WonderSeed Studios', 'The WonderSeed Foundation'],
