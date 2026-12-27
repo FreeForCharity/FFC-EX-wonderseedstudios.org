@@ -223,7 +223,7 @@ export const siteConfig: SiteConfig = {
   themeColor: '#14121b',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [],
-  ein: '',
+  ein: '82-5116959',
   phone: { display: '(818) 231-0235', tel: '8182310235' },
   addresses: [
     {
@@ -246,7 +246,7 @@ export const siteConfig: SiteConfig = {
     hubUrl: 'https://freeforcharity.org/hub/',
   },
   // Still awaiting the charity; each shows a placeholder until it is filled in.
-  pending: ['ein', 'social', 'team'],
+  pending: ['social', 'team'],
 }
 
 function configuredBasePath(): string {
