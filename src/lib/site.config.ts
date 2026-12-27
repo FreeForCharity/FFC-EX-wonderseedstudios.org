@@ -210,15 +210,15 @@ export const siteConfig: SiteConfig = {
   // Its contact form, which has a Volunteering choice.
   volunteerUrl: 'https://wonderseedfoundation.org/contact',
   description:
-    'The WonderSeed Foundation helps young people build emotional intelligence. Its main website is wonderseedfoundation.org.',
+    'WonderSeed Studios is a project of The WonderSeed Foundation, and it is under development. The foundation helps young people build emotional intelligence.',
   shortDescription:
-    'The WonderSeed Foundation helps young people build emotional intelligence. Its main website is wonderseedfoundation.org.',
+    'WonderSeed Studios is a project of The WonderSeed Foundation, and it is under development. The foundation helps young people build emotional intelligence.',
   // The project address until this repository serves the domain itself (public/CNAME).
   url: 'https://freeforcharity.github.io',
   twitterHandle: '',
   contactEmail: 'info@wonderseedfoundation.org',
-  keywords: ['nonprofit', 'charity', 'The WonderSeed Foundation'],
-  themeColor: '#ffffff',
+  keywords: ['nonprofit', 'charity', 'WonderSeed Studios', 'The WonderSeed Foundation'],
+  themeColor: '#14121b',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [],
   ein: '',
