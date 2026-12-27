@@ -202,7 +202,7 @@ export type SiteConfig = {
 
 export const siteConfig: SiteConfig = {
   name: 'The WonderSeed Foundation',
-  tagline: 'Los Angeles, California',
+  tagline: 'WonderSeed Studios',
   mission:
     'Helping young people build emotional intelligence through storytelling, virtual reality and AI.',
   // Its main page, where its own Donate button is.
