@@ -21,7 +21,7 @@
 Contact: mailto:info@wonderseedfoundation.org
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-wonderseedstudios.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-wonderseedstudios.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-wonderseedstudios.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-wonderseedstudios.org/security-acknowledgements
+Canonical: https://wonderseedstudios.org/.well-known/security.txt
+Canonical: https://wonderseedstudios.org/security.txt
+Policy: https://wonderseedstudios.org/vulnerability-disclosure-policy
+Acknowledgments: https://wonderseedstudios.org/security-acknowledgements
