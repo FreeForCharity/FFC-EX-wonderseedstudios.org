@@ -54,4 +54,16 @@ test.describe('Footer-only template', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1)
     await expect(page.locator('main#main-content')).toBeVisible()
   })
+
+  for (const width of [360, 768, 1024, 1440]) {
+    test(`should not scroll sideways at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 800 })
+      await page.goto('/')
+      await expect(page.locator('footer')).toBeVisible()
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - document.documentElement.clientWidth
+      )
+      expect(overflow).toBeLessThanOrEqual(0)
+    })
+  }
 })

@@ -1,6 +1,8 @@
 import React from 'react'
 import TeamMemberCard from '@/components/ui/TeamMemberCard'
 import { team } from '@/data/team'
+import { MainSiteLink, isSafe } from '@/components/home-page/MainSiteNotice'
+import type { MainSite } from '@/data/holding-page'
 import { PENDING_TEXT, isPending, siteConfig } from '@/lib/site.config'
 
 // Team members are sourced from src/data/team/*.json (aggregated in
@@ -19,7 +21,9 @@ export function teamHeading(name: string): string {
   return /^the\s/i.test(trimmed) ? `${trimmed} Team` : `The ${trimmed} Team`
 }
 
-const index = () => {
+// `mainSite` is set on a spare domain whose group has its own main website: an
+// empty roster then points to the team page there instead of waiting for names.
+const index = ({ mainSite }: { mainSite?: MainSite }) => {
   // Safety guard: with no members there is nothing to show (a pre-501(c)(3)
   // application supplies at least three, so this is normally populated).
   // A pending team is shown as a visible placeholder instead (see
@@ -38,9 +42,15 @@ const index = () => {
         {teamHeading(siteConfig.name)}
       </h1>
 
-      {isPending('team') && team.length === 0 && (
-        <p className="text-center italic text-gray-600">{PENDING_TEXT}</p>
-      )}
+      {team.length === 0 &&
+        (mainSite && isSafe(mainSite.teamUrl) ? (
+          <div className="aria-font px-5 text-center text-[18px]">
+            <p className="mb-7">You can meet the people behind it on its main website.</p>
+            <MainSiteLink href={mainSite.teamUrl}>Meet the team</MainSiteLink>
+          </div>
+        ) : (
+          <p className="text-center italic text-gray-600">{PENDING_TEXT}</p>
+        ))}
       <div className="w-[90%] mx-auto py-[40px]">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  items-stretch justify-center mb-[50px] gap-[30px]">
           {topRow.map((member) => (
